@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boogaloo&display=swap" rel="stylesheet">
+    <title>Dog Age Calculator</title>
+</head>
+
+<body>
+
+    <h1>Dog Age Calculator</h1>
+
+    <label for="dogAge">Enter your dog's age:</label>
+    <input type="number" id="dogAge" placeholder="e.g. 5" min="0">
+
+    <button id="calculateBtn">Calculate</button>
+
+    <p id="result"></p>
+
+    <img id="image" src="Image/puppy.png" class="images">
+
+    <script>
+
+        const img = document.getElementById("image");
+        const dogAgeInput = document.getElementById("dogAge");
+        const calculateBtn = document.getElementById("calculateBtn");
+        const result = document.getElementById("result");
+
+        calculateBtn.addEventListener("click", function () {
+            const dogAge = Number(dogAgeInput.value);
+
+            let humanAge;
+
+            if (dogAge === 1) {
+                humanAge = 15;
+                img.src = "Image/paws.png";
+
+            } else if (dogAge === 2) {
+                humanAge = 24;
+                img.src = "Image/paws.png";
+
+            } else if (dogAge > 2 && dogAge <= 8) {
+                humanAge = 24 + (dogAge - 2) * 4;
+                img.src = "Image/adult.png";
+
+            } else if (dogAge >= 9) {
+                humanAge = 24 + (dogAge - 2) * 4;
+                img.src = "Image/senior.png";
+
+
+            } else {
+                result.textContent = "Please enter a valid age.";
+                img.src = "Image/puppy.png";
+                return;
+            }
+
+            result.textContent = `Approximately ${humanAge} human years old.`;
+        });
+    </script>
+
+</body>
+
+</html>

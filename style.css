@@ -1,0 +1,76 @@
+
+body {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Boogaloo", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    color: rgb(43, 3, 3);
+    font-size: 60px;
+}
+
+label{
+    font-size: 40px;
+     padding: 10px;
+}
+
+
+input {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+button{
+    width: 100%;
+    max-width: 300px;
+  padding: 10px;
+  border: 2px solid #2a1975;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+p{
+    font-size: 40px;
+}
+
+.images {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 40px;
+    }
+
+    label {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 24px;
+    }
+
+    input,
+    button {
+        font-size: 18px;
+    }
+}
